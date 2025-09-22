@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidad - Calculadora de Comisiones</title>
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root{
+      --bg: #0b2239;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted:#5b6b7a;
+      --brand:#1fbf7a;   /* acento sobrio */
+      --ring: rgba(31,191,122,.25);
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --bg:#0b1522;
+        --card:#0f1b2a;
+        --ink:#e5edf6;
+        --muted:#9fb0c1;
+        --brand:#38d29d;
+        --ring: rgba(56,210,157,.25);
+      }
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(31,191,122,.15), transparent 60%),
+        radial-gradient(900px 500px at 110% 20%, rgba(3,169,244,.12), transparent 55%),
+        var(--bg);
+      color:var(--ink);
+      line-height:1.6;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+
+    .card{
+      width:min(860px, 100%);
+      background:var(--card);
+      border-radius:18px;
+      padding:32px clamp(20px, 5vw, 48px);
+      box-shadow:
+        0 8px 30px rgba(2,6,23,.18),
+        0 2px 8px rgba(2,6,23,.08);
+      border:1px solid rgba(255,255,255,.06);
+    }
+
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      margin-bottom:8px;
+    }
+
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 12px;
+      border-radius:12px;
+      background:linear-gradient(180deg, rgba(31,191,122,.10), rgba(31,191,122,.05));
+      color:var(--ink);
+      border:1px solid var(--ring);
+      width:max-content;
+      margin-bottom:18px;
+      font-size:.95rem;
+      font-weight:600;
+      letter-spacing:.2px;
+    }
+
+    h1{
+      font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.2rem);
+      line-height:1.2;
+      margin:0;
+    }
+    p{margin:.65rem 0; color:var(--ink)}
+    .muted{color:var(--muted)}
+    .footer-note{
+      margin-top:20px;
+      padding-top:16px;
+      border-top:1px dashed rgba(99, 102, 241, .25);
+      font-size:.95rem;
+    }
+
+    /* tipografía un poco más elegante en títulos en navegadores que soporten */
+    @supports (font-variation-settings: normal){
+      h1{font-family: "Inter var", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;}
+    }
+
+    /* accesibilidad: foco visible */
+    a, button, .card{
+      outline-color: var(--brand);
+      outline-offset: 3px;
+    }
+
+    /* SVG */
+    .icon{
+      width:44px; height:44px;
+      flex:0 0 auto;
+      color:var(--brand);
+      filter: drop-shadow(0 6px 12px rgba(31,191,122,.35));
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <span class="badge" aria-label="Documento oficial">
+      <!-- pequeño icono de escudo/candado -->
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v2H6a2 2 0 0 0-2 2v7a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4v-7a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 7V7a3 3 0 0 1 6 0v2H9Zm3 5a2 2 0 1 1 0 4a2 2 0 0 1 0-4Z"/>
+      </svg>
+      Política de Privacidad
+    </span>
+
+    <header>
+      <h1>Calculadora de Comisiones</h1>
+    </header>
+
+    <p>
+      La aplicación <strong>Calculadora de Comisiones</strong> no recopila, almacena ni comparte datos personales de los usuarios.
+    </p>
+    <p>
+      La app se limita exclusivamente a realizar cálculos matemáticos según los datos introducidos manualmente por el usuario.
+    </p>
+    <p>
+      No se solicitan permisos sensibles (cámara, ubicación, micrófono, contactos, etc.).
+    </p>
+    <p>
+      En caso de que en futuras versiones se requiera acceso a datos personales, se notificará previamente al usuario y se actualizará esta política.
+    </p>
+
+    <p class="footer-note muted">
+      Última actualización: septiembre 2025
+    </p>
+  </main>
+</body>
+</html>
